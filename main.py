@@ -7,9 +7,10 @@ def solve(data):
     # big-integer squares. A digit's ASCII code has the same parity as
     # the digit itself ('0' is 48).
     total = 0
+    parse = int
     for tok in data.split():
         if tok[-1] & 1 == 0:
-            x = int(tok)
+            x = parse(tok)
             total += x * x
     return total
 
